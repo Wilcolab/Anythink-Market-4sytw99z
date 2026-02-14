@@ -1,0 +1,16 @@
+/**
+ * Convert text to snake case
+ * @param {string} text - The text to convert
+ * @returns {string} - The text converted to snake case
+ */
+function toSnakeCase(text) {
+  return text
+    .replace(/([a-z])([A-Z])/g, '$1_$2') // camelCase to snake_case
+    .replace(/[\s-]+/g, '_') // spaces and hyphens to underscores
+    .toLowerCase(); // convert to lowercase
+}
+
+module.exports = {
+  toSnakeCase,
+};
+
